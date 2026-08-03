@@ -1,0 +1,5 @@
+{
+  "vocab_size": 800,
+  "pattern": "\\\\[a-zA-Z]+|.",
+  "min_frequency": 2
+}

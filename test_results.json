@@ -1,0 +1,128 @@
+{
+  "cer": 0.0,
+  "wer": 0.0,
+  "total_samples": 20,
+  "exact_matches": 20,
+  "results": [
+    {
+      "index": 0,
+      "ground_truth": "\\frac{d}{dx}(x^2)=2x",
+      "prediction": "\\frac{d}{dx}(x^2)=2x",
+      "match": true
+    },
+    {
+      "index": 1,
+      "ground_truth": "\\int \\cos x\\,dx=\\sin x+C",
+      "prediction": "\\int \\cos x\\,dx=\\sin x+C",
+      "match": true
+    },
+    {
+      "index": 2,
+      "ground_truth": "ចូរប្រៀបធៀប",
+      "prediction": "ចូរប្រៀបធៀប",
+      "match": true
+    },
+    {
+      "index": 3,
+      "ground_truth": "ចូរប្រៀបធៀប",
+      "prediction": "ចូរប្រៀបធៀប",
+      "match": true
+    },
+    {
+      "index": 4,
+      "ground_truth": "\\log(ab)=\\log a+\\log b",
+      "prediction": "\\log(ab)=\\log a+\\log b",
+      "match": true
+    },
+    {
+      "index": 5,
+      "ground_truth": "\\overline{AB}",
+      "prediction": "\\overline{AB}",
+      "match": true
+    },
+    {
+      "index": 6,
+      "ground_truth": "\\frac{x^2-1}{x-1}=x+1",
+      "prediction": "\\frac{x^2-1}{x-1}=x+1",
+      "match": true
+    },
+    {
+      "index": 7,
+      "ground_truth": "\\sin^2x+\\cos^2x=1",
+      "prediction": "\\sin^2x+\\cos^2x=1",
+      "match": true
+    },
+    {
+      "index": 8,
+      "ground_truth": "\\int_0^1 x^2dx=\\frac13",
+      "prediction": "\\int_0^1 x^2dx=\\frac13",
+      "match": true
+    },
+    {
+      "index": 9,
+      "ground_truth": "\\sum_{i=1}^{n}i^2=\\frac{n(n+1)(2n+1)}6",
+      "prediction": "\\sum_{i=1}^{n}i^2=\\frac{n(n+1)(2n+1)}6",
+      "match": true
+    },
+    {
+      "index": 10,
+      "ground_truth": "គណនាតម្លៃ",
+      "prediction": "គណនាតម្លៃ",
+      "match": true
+    },
+    {
+      "index": 11,
+      "ground_truth": "\\int_0^1 x^2dx=\\frac13",
+      "prediction": "\\int_0^1 x^2dx=\\frac13",
+      "match": true
+    },
+    {
+      "index": 12,
+      "ground_truth": "រកមុំ",
+      "prediction": "រកមុំ",
+      "match": true
+    },
+    {
+      "index": 13,
+      "ground_truth": "\\lim_{x\\to0}\\frac{1-\\cos x}{x^2}=\\frac12",
+      "prediction": "\\lim_{x\\to0}\\frac{1-\\cos x}{x^2}=\\frac12",
+      "match": true
+    },
+    {
+      "index": 14,
+      "ground_truth": "រកដែនកំណត់នៃអនុគមន៍",
+      "prediction": "រកដែនកំណត់នៃអនុគមន៍",
+      "match": true
+    },
+    {
+      "index": 15,
+      "ground_truth": "រកតម្លៃនៃអថេរ",
+      "prediction": "រកតម្លៃនៃអថេរ",
+      "match": true
+    },
+    {
+      "index": 16,
+      "ground_truth": "គណនាលទ្ធផលចុងក្រោយ",
+      "prediction": "គណនាលទ្ធផលចុងក្រោយ",
+      "match": true
+    },
+    {
+      "index": 17,
+      "ground_truth": "\\binom{n}{k}",
+      "prediction": "\\binom{n}{k}",
+      "match": true
+    },
+    {
+      "index": 18,
+      "ground_truth": "\\angle ABC=90^\\circ",
+      "prediction": "\\angle ABC=90^\\circ",
+      "match": true
+    },
+    {
+      "index": 19,
+      "ground_truth": "រកអនុគមន៍កំណើន",
+      "prediction": "រកអនុគមន៍កំណើន",
+      "match": true
+    }
+  ]
+}
