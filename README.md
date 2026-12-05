@@ -1,6 +1,6 @@
 # Khmer + LaTeX OCR with PARSeq & BPE Tokenizer
 
-An end-to-end OCR system for **Khmer script** and **LaTeX math expressions**, built on the [PARSeq](https://github.com/youdao-ai/PARSeq) vision transformer architecture with a custom BPE (Byte-Pair Encoding) tokenizer. Fine-tuned on the [`krotreaksmey/synthetic_khmer_math`](https://huggingface.co/datasets/krotreaksmey/synthetic_khmer_math) dataset using LoRA for parameter-efficient training.
+An end-to-end OCR system for **Khmer script** and **LaTeX math expressions**, built on the [PARSeq](https://github.com/youdao-ai/PARSeq) vision transformer architecture with a custom BPE (Byte-Pair Encoding) tokenizer. Fine-tuned on the [`krotreaksmey/synthetic_khmer_math`](https://huggingface.co/datasets/krotreaksmey/synthetic_khmer_math) dataset using LoRA for parameter-efficient training.in hugging faec (`https://huggingface.co/krotreaksmey/TinyOCRkhmer`)
 
 ## Results
 
